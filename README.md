@@ -2,6 +2,23 @@
 
 BIZ UDゴシックとBIZ UDPゴシックのOFL版を元にした非公式の派生フォントです．日本語と英数字が混在する技術文書や資料での利用を想定しています．
 
+## 開発背景
+
+BIZ UDゴシックは文字幅が一定で，日本語の字間や文字位置を揃えやすい書体です．一方，BIZ UDPゴシックは文字ごとに送り幅が調整されており，英数字などを自然な間隔で組むことができます．
+
+日本語と英数字が混在する技術文書やプレゼンテーション資料では，全角文字の幅を一定に保ちながら，半角英数字・記号には文字ごとに適した幅を用いたい場合があります．従来の2書体を使い分けることで実現できますが，文字種に応じてフォントを切り替える必要があります．
+
+HYBRIZ UDhゴシックは，両書体の特徴を一つのフォントにまとめることで，フォントの切り替えを必要とせず，日本語の文字位置の揃いやすさと英数字の自然な文字間隔を両立することを目的としています．また，半角スペースを全角文字の1/2幅とすることで，空白の幅を揃えやすくしています．
+
+帳票 UDhゴシックでは，さらに半角数字の送り幅を統一しています．数字列の桁位置を揃えやすくし，表や帳票，数値データの表示に適した仕様としています．
+
+| 書体 | 全角文字 | 半角英数字 | 半角数字の送り幅 |
+| --- | --- | --- | --- |
+| BIZ UDゴシック | 等幅 | 等幅 | 等幅 |
+| BIZ UDPゴシック | プロポーショナル | プロポーショナル | 1のみ異なる |
+| HYBRIZ UDhゴシック | 等幅 | プロポーショナル | 1のみ異なる |
+| 帳票 UDhゴシック | 等幅 | プロポーショナル | 等幅 |
+
 ## 特徴
 
 - 全角文字：等幅
@@ -17,6 +34,8 @@ BIZ UDゴシックとBIZ UDPゴシックのOFL版を元にした非公式の派�
 ## English
 
 An unofficial hybrid derivative of the OFL versions of BIZ UDGothic and BIZ UDPGothic. Full-width characters retain fixed widths, half-width Latin characters and symbols use proportional widths, and the space is half an em. The FORM UDhGothic variant has tabular digits.
+
+The hybrid design is intended for documents that benefit from consistent full-width character spacing and proportional Latin typography without switching between font families. The FORM variant additionally supports digit alignment in tables and numerical data.
 
 ## License and attribution
 
