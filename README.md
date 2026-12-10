@@ -1,4 +1,4 @@
-# Hybriz UDhゴシック / Hybriz UDh Gothic
+# HYBRIZ UDhゴシック / HYBRIZ UDh Gothic
 
 BIZ UDゴシックとBIZ UDPゴシックのOFL版を元にした非公式の派生フォントです．日本語と英数字が混在する技術文書や資料での利用を想定しています．
 
@@ -7,7 +7,7 @@ BIZ UDゴシックとBIZ UDPゴシックのOFL版を元にした非公式の派�
 - 全角文字：等幅
 - 半角英数字・記号：プロポーショナル
 - 半角スペース：全角幅の1/2
-- 帳票版（Hybriz FORM UDhGothic）：半角数字0–9の送り幅を統一
+- 帳票 UDhゴシック（FORM UDhGothic）：半角数字0–9の送り幅を統一
 - Regular / Bold の2ウェイト
 
 ## インストール
@@ -16,7 +16,7 @@ BIZ UDゴシックとBIZ UDPゴシックのOFL版を元にした非公式の派�
 
 ## English
 
-An unofficial hybrid derivative of the OFL versions of BIZ UDGothic and BIZ UDPGothic. Full-width characters retain fixed widths, half-width Latin characters and symbols use proportional widths, and the space is half an em. The FORM variant has tabular digits.
+An unofficial hybrid derivative of the OFL versions of BIZ UDGothic and BIZ UDPGothic. Full-width characters retain fixed widths, half-width Latin characters and symbols use proportional widths, and the space is half an em. The FORM UDhGothic variant has tabular digits.
 
 ## License and attribution
 
@@ -28,6 +28,6 @@ The tabular-digit variant was inspired by [FORM UDPGothic by jz5](https://github
 
 Copyright 2022 The BIZ UDGothic Project Authors. Licensed under the SIL Open Font License 1.1; see [OFL.txt](OFL.txt).
 
-BIZ UDGothic is a trademark of Morisawa Inc. This independent derivative is not affiliated with or endorsed by Morisawa Inc. or Google.
+BIZ UDGothic is a trademark of Morisawa Inc. This independent derivative is not affiliated with or endorsed by Morisawa Inc., Google, or jz5.
 
 Initial public version: 1.000.
