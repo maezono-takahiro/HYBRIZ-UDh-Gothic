@@ -22,6 +22,10 @@ An unofficial hybrid derivative of the OFL versions of BIZ UDGothic and BIZ UDPG
 
 Original project: [BIZ UD Gothic](https://github.com/googlefonts/morisawa-biz-ud-gothic).
 
+帳票版の数字の等幅化は，jz5氏による[帳票 UDPゴシック（FORM UDPGothic）](https://github.com/jz5/FORM-UDPGothic)を参考にしています．
+
+The tabular-digit variant was inspired by [FORM UDPGothic by jz5](https://github.com/jz5/FORM-UDPGothic).
+
 Copyright 2022 The BIZ UDGothic Project Authors. Licensed under the SIL Open Font License 1.1; see [OFL.txt](OFL.txt).
 
 BIZ UDGothic is a trademark of Morisawa Inc. This independent derivative is not affiliated with or endorsed by Morisawa Inc. or Google.
